@@ -3,4 +3,4 @@ Files used to benchmark methods against the PLA15 dataset. The original PLA15 da
 
 If you use this, please cite [the original PLA15 paper](https://pubs.acs.org/doi/full/10.1021/acs.jcim.9b01171) from Kristian Kříž and Jan Řezáč.
 
-Peter Skopp supplied the PENNe (see the [PENNe preprint](https://arxiv.org/abs/2612.04288)) interaction energies in [PLA15/raw_predictions.csv](PLA15/raw_predictions.csv) directly.
+Peter Skopp provided the [PENNe](https://arxiv.org/abs/2612.04288) interaction energies in [PLA15/raw_predictions.csv](PLA15/raw_predictions.csv).
